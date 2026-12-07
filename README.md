@@ -13,14 +13,14 @@ A aplicação realiza inicialmente uma validação da idade. Em seguida, consult
 
 A aprovação e a modalidade do cartão são determinadas pelas seguintes regras:
 
-| Condição | Resultado | Limite |
-|---|---|---:|
-| Idade inferior a 18 anos | Exceção: idade inválida | — |
-| Idade não inteira | Exceção: idade inválida | — |
-| Cliente inadimplente | Não aprovado | R$ 0 |
-| Cliente adimplente, renda inferior a R$ 1.500 | Não aprovado | R$ 0 |
-| Cliente adimplente, renda de R$ 1.500 até R$ 4.999,99 | Padrão | R$ 1.500 |
-| Cliente adimplente, renda igual ou superior a R$ 5.000 | Premium | R$ 10.000 |
+| Condição                                               | Resultado               |    Limite |
+| ------------------------------------------------------ | ----------------------- | --------: |
+| Idade inferior a 18 anos                               | Exceção: idade inválida |         — |
+| Idade não inteira                                      | Exceção: idade inválida |         — |
+| Cliente inadimplente                                   | Não aprovado            |      R$ 0 |
+| Cliente adimplente, renda inferior a R$ 1.500          | Não aprovado            |      R$ 0 |
+| Cliente adimplente, renda de R$ 1.500 até R$ 4.999,99  | Padrão                  |  R$ 1.500 |
+| Cliente adimplente, renda igual ou superior a R$ 5.000 | Premium                 | R$ 10.000 |
 
 O objetivo da atividade é desenvolver testes automatizados que verifiquem o comportamento da aplicação, utilizando Jest e recursos de Mock para isolar a consulta ao sistema externo.
 
@@ -80,12 +80,12 @@ O Prettier será utilizado para verificar automaticamente o cumprimento dessas c
 
 A execução dos testes deverá alcançar, no mínimo, os seguintes índices de cobertura sobre o arquivo `src/solicitaCartao.js`:
 
-| Indicador | Cobertura mínima |
-|---|---:|
-| Statements (instruções) | 90% |
-| Branches (ramificações) | 90% |
-| Functions (funções) | 90% |
-| Lines (linhas) | 90% |
+| Indicador               | Cobertura mínima |
+| ----------------------- | ---------------: |
+| Statements (instruções) |              90% |
+| Branches (ramificações) |              90% |
+| Functions (funções)     |              90% |
+| Lines (linhas)          |              90% |
 
 **Atenção:** os quatro indicadores devem atingir individualmente o percentual mínimo exigido.
 
@@ -113,17 +113,13 @@ Exemplo de preenchimento:
 // ==========================================
 
 // Informe o número do grupo:
-const grupo = 'GRUPO 03'
+const grupo = "GRUPO 03";
 
 // Informe os nomes completos dos integrantes:
-const integrantes = [
-  'João da Silva',
-  'Maria Oliveira',
-  'Pedro Santos'
-]
+const integrantes = ["João da Silva", "Maria Oliveira", "Pedro Santos"];
 
-console.log(`Executando testes do ${grupo}`)
-console.log(`Integrantes: ${integrantes.join(', ')}`)
+console.log(`Executando testes do ${grupo}`);
+console.log(`Integrantes: ${integrantes.join(", ")}`);
 ```
 
 **Atenção:** os dados de identificação devem corresponder aos integrantes que efetivamente participaram da atividade. Todos os membros da equipe devem ser identificados.
@@ -132,13 +128,13 @@ console.log(`Integrantes: ${integrantes.join(', ')}`)
 
 A entrega será realizada por meio do repositório GitHub disponibilizado para a atividade.
 
-| Critério | Requisito |
-|---|---|
-| Identificação | Grupo e integrantes informados |
+| Critério          | Requisito                                   |
+| ----------------- | ------------------------------------------- |
+| Identificação     | Grupo e integrantes informados              |
 | Testes funcionais | Todos os cenários obrigatórios contemplados |
-| Jest e Mock | Utilização correta dos recursos |
-| Cobertura | Mínimo de 90% em cada indicador |
-| Prettier | Código formatado corretamente |
+| Jest e Mock       | Utilização correta dos recursos             |
+| Cobertura         | Mínimo de 90% em cada indicador             |
+| Prettier          | Código formatado corretamente               |
 
 **Data limite:** 20/12/2026, às 23h59.
 
